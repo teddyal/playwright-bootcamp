@@ -6,3 +6,11 @@ export type Book = {
     publishedYear: number;
     isAvailable: boolean;
 }
+
+export type OrderStatus = "pending" | "shipped" | "delivered" | "cancelled";
+
+export type BookOrder = {
+    books: Book[],
+    status: OrderStatus,
+    orderPrice: number;
+}
