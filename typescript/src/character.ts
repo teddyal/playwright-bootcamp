@@ -11,6 +11,11 @@ export class Character{
         this.magicalStrength = magicalStrength;
     }
 
+    castSpell(spell:string) : void{
+        console.log(`${this.name} casts ${spell}`)
+        this.magicalStrength++; // this.magicalStrength = this.magicalStrength + 1
+    }
+
     display(): void {
         console.log(`${this.name} from ${this.house} with magical strength ${this.magicalStrength}`)
     }
