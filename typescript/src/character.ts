@@ -1,14 +1,18 @@
 export type House = "Gryffindor" | "Slytheryn" | "Hufflepuff" | "Ravenclaw"
 
 export class Character{
-    name: String;
-    house: House;
-    magicalStrength: number;
+    public name: String;
+    public house: House;
+    protected magicalStrength: number;
 
     constructor(name: String, house: House, magicalStrength: number){
         this.name = name;
         this.house = house;
         this.magicalStrength = magicalStrength;
+    }
+
+    private setMagicalStrength(strength: number){
+        this.magicalStrength = strength ;
     }
 
     castSpell(spell:string) : void{

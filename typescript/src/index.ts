@@ -3,6 +3,8 @@ import { HouseManager } from "./house_manager";
 import { Professor } from "./professor";
 
 const harry = new Character("Harry Potter", "Gryffindor", 90);
+
+harry.setMagicalStrength(60);
 const hermione = new Character("Hermione Granger", "Gryffindor", 100);
 const draco = new Character("Draco Malfoy","Slytheryn", 85);
 const cedric = new Character("Cedric Diggory", "Hufflepuff", 80);
