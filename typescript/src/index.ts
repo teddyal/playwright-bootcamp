@@ -1,8 +1,11 @@
 import { Character, House } from "./character";
 import { HouseManager } from "./house_manager";
+import { Pet } from "./pet";
 import { Professor } from "./professor";
 
-const harry = new Character("Harry Potter", "Gryffindor", 90);
+const hedwig = new Pet("Hedwig", "Owl");
+
+const harry = new Character("Harry Potter", "Gryffindor", 90, hedwig);
 
 harry.setMagicalStrength(60);
 const hermione = new Character("Hermione Granger", "Gryffindor", 100);
@@ -22,7 +25,7 @@ slytherinManager.addMember(snape);
 snape.boostStrength();
 snape.display();
 
-
+harry.startQuest();
 // harry.display();
 // harry.castSpell("Accio");
 // harry.display();
